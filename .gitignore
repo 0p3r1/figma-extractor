@@ -1,0 +1,19 @@
+# Extraction output (default --out). Using a custom --out? Add it here too.
+figma/
+
+# Secrets — never commit a Figma token
+.env
+.env.*
+!.env.example
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
